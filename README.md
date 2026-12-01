@@ -30,13 +30,6 @@
 
 ###
 
-<h3 align="left">👨‍💻 About Me</h3>
-
-###
-
-<p align="left">
-Hey there 👋 I'm Nitin
-
 🧑‍💻 About Me
 
 Hello everyone! I'm Nitin, a Full Stack Developer specializing in the MERN Stack.
