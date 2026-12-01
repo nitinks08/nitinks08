@@ -35,13 +35,36 @@
 ###
 
 <p align="left">
-Hello everyone! This is my profile where I share my journey as a Computer Science student passionate about Artificial Intelligence, Machine Learning, Full Stack Development, and Problem Solving. <br><br>
+Hey there 👋 I'm Nitin
 
-- 🔭 I’m currently working on Full Stack and AI/ML based projects <br>
-- 🌱 I’m currently learning AI/ML, APIs, Full Stack Development, and Problem Solving 🚀 <br>
-- 💻 Exploring React, Tailwind CSS, Django, and modern web technologies <br>
-- 🧠 Solving DSA problems and improving development skills daily <br>
-- ⚡ In my free time I explore new technologies and build projects
+🧑‍💻 About Me
+
+Hello everyone! I'm Nitin, a Full Stack Developer specializing in the MERN Stack.
+
+I love building complete web applications from scratch — from designing a clean and responsive frontend to building backend APIs and managing databases. For me, development is not just about writing code, it's about solving real-world problem.
+
+🚀 What I Do:
+
+I build full-stack web apps using MongoDB, Express.js, React.js, and Node.js. I create REST APIs, implement user authentication with JWT, manage database schemas, and deploy projects on platforms like Vercel.
+
+On the frontend, I focus on creating fast, responsive, and user-friendly interfaces with React.js and Tailwind CSS. On the backend, I focus on writing clean, scalable, and secure APIs with Node.js and Express.js.
+
+🔭 Currently Working On:
+
+- Building real-world Full Stack MERN projects.
+- Improving my backend skills - Authentication, Authorization, and Database Design.
+- Solving DSA problems daily to strengthen my problem-solving and logic
+
+🌱 Currently Learning:
+
+- Advanced React - Hooks, Context API, Performance Optimization
+- REST API Design, JWT Auth & Middleware
+- System Design Basics, Deployment & Git Workflow
+
+💡 My Goal:
+
+To work as a Full Stack Developer in a team where I can contribute to live projects, learn from experienced developers, and grow into a skilled Software Engineer who can handle a product end-to-end.
+
 </p>
 
 ###
